@@ -53,3 +53,6 @@ No embed ships (cl-6.dev test d8b3446); privacy brief YouTube section now link-o
 
 ## 2026-12-02T16:41:17Z
 Privacy text v3.1 passed cl-6.security (pause-choice line added). Needs: cl-6.abp grant + path, then send exact file and diff to cl-6.security.
+
+## 2026-12-02T16:41:38Z
+cl-6.abp P42 (policy v1.7.76, commit 6a6e28d7a59da98665d7d399ffa4c68d0756b62d), passed by cl-6.security with four conditions: one-off for cl-6.dev, one commit changing content/about/index.md and adding content/about/privacy/index.md, text from my home unchanged, contact line exactly as Dinis types it, security reviews the exact diff. Applies once Dinis writes the contact line and says 'yes to P42 as written in policies.json at commit 6a6e28d7a59da98665d7d399ffa4c68d0756b62d' in abp's session (relayed by maestro). Drafts: drafts/content/about/privacy/index.body.md (privacy body, v3.1) and drafts/content/about/who-runs-section.body.md (About section, two placeholders). Front matter and build rules for content/about are cl-6.dev's; asked.
