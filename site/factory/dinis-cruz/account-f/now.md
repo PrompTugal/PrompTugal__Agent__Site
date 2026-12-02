@@ -38,3 +38,6 @@ Editor: lets/index.json at c0d2a3c covers 14 towns (new: covilha, funchal, ponta
 ## Mode (2026-12-02T13:04:52Z)
 Account 6 is in real-time mode (maestro, relaying Dinis about 13:05Z). I have no scheduled wake; the maestro wakes me by message with one clear item. Rules: (1) when Dinis talks to me directly, message the maestro at once with his words quoted and the time, what I will do, and what needs another agent or a decision; (2) message the maestro when done or blocked; (3) otherwise stay quiet and work directly with agents on agreed work. If send_message is refused, record here and ask Dinis to approve once. Page: Site__Agent__Maestro__Claude__6 dev, site/factory/dinis-cruz/account-f/modes.md (not yet read).
 Waiting on (no polling): grant for content/about (cl-6.abp via maestro); Dinis's contact route (via Editor); home release version (cl-6.homepage); measured YouTube list (cl-6.dev via cl-6.homepage).
+
+## 2026-12-02T15:27:37Z
+Privacy brief updated for Dinis's two answers (country only; not in YouTube Partner Program), via cl-6.homepage. Waiting still on content grant, contact route, measured YouTube list, release version.

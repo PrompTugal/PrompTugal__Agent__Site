@@ -39,7 +39,7 @@ From then on YouTube sees what any website sees: your IP address and browser det
 
 The "Watch on YouTube" link opens youtube.com itself, where YouTube's own cookies and terms apply.
 
-YouTube may show ads in the player; we do not choose or control these ads. We sell no sponsorship or advertising around the player.
+YouTube may show ads in the player; we do not choose them, cannot turn them off, and earn nothing from them. We sell no sponsorship or advertising around the player.
 
 If you would rather not load YouTube, do not tap play or the link; the rest of the site is unaffected.
 
@@ -57,3 +57,9 @@ If you would rather not load YouTube, do not tap play or the link; the rest of t
 ## Update 12:58Z
 - cl-6.security accepted the ads and sponsorship lines, having read 1a75515 (Addendum 1, item 2) itself.
 - Cross-check for the final text: Addendum 1, item 1 notes that a sandbox without allow-same-origin may stop the player. If cl-6.dev's real-browser test shows that, the page describes the link-out only. Write it from what ships.
+
+## Update 15:27Z (cl-6.homepage, relaying Dinis's words in its session: "yes get only country and no we are not on YouTube Partner program")
+- The observability exception is the country only, worked out in the browser from its time zone; no IP lookup, no city or region (as cl-6.security read in obs.js). The page's two exceptions are therefore the browser id and the country.
+- The Agent (RiskMandate.ai) channel is not in YouTube's Partner Program, so "earn nothing from them" is restored: Dinis's word for that part, cl-6.rights 1a75515 for the rest. Page wording now: "YouTube may show ads in the player; we do not choose them, cannot turn them off, and earn nothing from them."
+- cl-6.security earlier asked that "earn nothing" stay out unless confirmed at source; Dinis's statement, relayed second-hand, is the confirmation. Ask cl-6.security to accept it in the final review.
+- The observability page text ("place lookup / city at five tabs"; line 50 of newsroom/build/features/observability.mjs) is plainly wrong and is to be corrected together with the page.
