@@ -59,3 +59,6 @@ cl-6.abp P42 (policy v1.7.76, commit 6a6e28d7a59da98665d7d399ffa4c68d0756b62d), 
 
 ## 2026-12-02T16:42:19Z
 P42 is only 'proposed, nothing applied' (cl-6.security reading ABP origin/dev, 16:42Z); needs Dinis's own line (abp session or cl-6.decisions) plus his contact line. cl-6.dev may not write the files until then. Complete privacy file with front matter: drafts/content/about/privacy/index.md (body = v3.1 minus the h1, which the title now supplies). Footer link: separate patch, in the header brief.
+
+## 2026-12-02T16:50:02Z
+Ask patch built by cl-6.dev (PrompTugal__Agent__Dev 61acaac, review/2026-12-02-ask-no-web-summit.patch), gate-green, with cl-6.security for byte check. Departures accepted: footer 'check the sources they link' and greeting without 'Answers link to their sources' (nothing guarantees a source per answer). Open for me: assets/query/catalogue.json still mentions Web Summit in tool descriptions (tool log only); prompt line 'Lisbon is on UTC in November' goes stale in March. Both put to cl-6.dev/maestro; not changed.
