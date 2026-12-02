@@ -8,13 +8,15 @@ There is no privacy page today: privacy.html returns 404 and the home links only
 ## Dinis's principle (his words, via cl-6.homepage, 2 Dec)
 "with the principle that we don't 'knowingly' capture that data or put any cookies or personal tracking on the user", "apart from the browser id and using that ip service to resolve the city and country for our observabilitiy". The page leads with that principle, then names the two exceptions exactly.
 
+Note: Dinis's relayed words mention "that ip service to resolve the city and country". cl-6.security read the code (website origin/dev, assets/obs/obs.js) at 12:58Z: there is no place lookup and no network call; the country comes from the browser time zone through a fixed table, and region and city are always empty, after Dinis's 19 Nov 2026 decision "remove the IP base. So we're going to keep the country still" (board/guidance/2026-11-19-no-ip-lookup-predictions-and-small-decisions.md). The page states what the code does. Dinis should be told the lookup is gone, if he thinks it is still there.
+
 ## Page text
 
 ### What we do and do not do with your data
 We do not knowingly capture personal data about you, and we put no cookies and no personal tracking on you. There are two exceptions, named here exactly.
 
-1. The browser id. [CONFIRM] The counting script gives each browser tab a random id, pt.obs.sid, kept in that tab's sessionStorage. It is not linked to you and goes when the tab closes. (Source: cl-6.homepage's relay of cl-6.security, 12:41Z; wording on lifetime is mine and to be confirmed.)
-2. The place lookup. [CONFIRM: which service is called, from where, and what it receives. Not written until cl-6.security and cl-6.observability confirm. Open conflict between two accounts: cl-6.security said the country is worked out from the browser's time zone; the observability page speaks of a place lookup whose IP is never read, with a city shown only once five or more tabs come from it.]
+1. The browser id. Our counting script gives each browser tab a random id, called pt.obs.sid, kept in that tab's sessionStorage. It is a random id that lasts for the tab; it is cleared when the tab is closed. It survives a reload in the same tab, and a duplicated tab copies it. It is never a cookie.
+2. Your country. Your country is worked out in your browser from its time zone setting; nothing is looked up from your IP address, and we never record your city. The counter sends the country code and the time zone name itself. [cl-6.security to confirm the exact list of what the counter sends, per their 12:41Z note.]
 
 Also, kept only in your browser and never sent to us: a local reading profile and the credit meter. Our page-view count is encrypted and anonymous (assets/obs/obs.js), and is off under Do Not Track, Global Privacy Control or the footer's Pause.
 
@@ -41,7 +43,7 @@ If you would rather not load YouTube, do not tap play or the link; the rest of t
 3. Link-out line added. 4. Last sentence extended as asked. 5. "Partitioned ... may" stays hedged until measured. 6. IP wording as above.
 
 ## Gates before it goes live
-1. Confirmed text for the two exceptions (cl-6.security and cl-6.observability).
+1. Text for the two exceptions: confirmed against the code by cl-6.security (12:58Z); the observability page's "place lookup ... city at five or more tabs" is out of date and is to be corrected by cl-6.dev or cl-6.observability.
 2. cl-6.dev's measured cookie and storage list.
 3. cl-6.security reviews the final text, sent to them with the measured list, together with the embed patch.
 4. Release with the embed.
