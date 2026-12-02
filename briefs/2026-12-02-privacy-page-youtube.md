@@ -16,7 +16,13 @@ Note: Dinis's relayed words mention "that ip service to resolve the city and cou
 We do not knowingly capture personal data about you, and we put no cookies and no personal tracking on you. There are two exceptions, named here exactly.
 
 1. The browser id. Our counting script gives each browser tab a random id, called pt.obs.sid, kept in that tab's sessionStorage. It is a random id that lasts for the tab; it is cleared when the tab is closed. It survives a reload in the same tab, and a duplicated tab copies it. It is never a cookie.
-2. Your country. Your country is worked out in your browser from its time zone setting; nothing is looked up from your IP address, and we never record your city. The counter sends the country code and the time zone name itself. [cl-6.security to confirm the exact list of what the counter sends, per their 12:41Z note.]
+2. Your country. Your country is worked out in your browser from its time zone setting; nothing is looked up from your IP address, and we never record your city. 
+
+What the counter sends (exact list, from obs.js as read by cl-6.security at 12:59Z; all of it is encrypted in your browser before sending, and nothing else is sent):
+- on every event: format markers (v, src), the site's host, the site version, the time to the minute; the tab id (sid), the page (path), the referring host only (ref); your browser language (lang), device size as phone, tablet or desktop (screen), your time zone name (tz); and country and country code (from the time zone), with region and city always empty;
+- only when present: "agent" (a bot that declares itself), "via" (a link tag from ?via=, utm_campaign or utm_source), "variant" (an A/B page variant);
+- on page load ("view"); when you hide or close the tab ("read": seconds the page was visible, capped at 3600, and how far you scrolled, in percent); when you vote ("vote": +1 or -1 and the page voted on).
+The page should put this in plain words for readers and may keep the field names for the curious.
 
 Also, kept only in your browser and never sent to us: a local reading profile and the credit meter. Our page-view count is encrypted and anonymous (assets/obs/obs.js), and is off under Do Not Track, Global Privacy Control or the footer's Pause.
 
