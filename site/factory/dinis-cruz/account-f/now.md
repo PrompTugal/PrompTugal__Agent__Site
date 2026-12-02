@@ -65,3 +65,6 @@ Ask patch built by cl-6.dev (PrompTugal__Agent__Dev 61acaac, review/2026-12-02-a
 
 ## 2026-12-02T16:57:03Z
 cl-6.dev built the two leftovers (PrompTugal__Agent__Dev eb3615b): Lisbon offset derived from date; catalogue.json summit wording neutral. NEW: assets/core/tools.js tool descriptions/results carry summit text and are also the public tool API (llms.txt, agents). My recommendation sent to cl-6.dev: (1) prose-only neutralisation now; (2) hold the summit object in now's result and (3) the web-summit organiser filter / agenda tool until cl-6.rights decides whether summit tools stay in the Ask (via cl-6.security). API shape is not mine to change.
+
+## 2026-12-02T17:13:24Z
+Ask is live without Web Summit text as v0.1.2598 (cl-6.dev; cl-6.security's post-review passed). tools.js step 1 built (PrompTugal__Agent__Dev e4490a2, prose only, with security for byte check). Held for cl-6.rights via cl-6.security: the 'summit' object in now's result; organiser value 'web-summit' and kind 'night-summit' in tool schemas. Real bug found by cl-6.dev: the tools compare UTC against the agenda's Lisbon wall-clock times (field lisbon_time), an hour out from late March to October; fixing it changes shared helpers of the public tool API; for cl-6.security to decide. Not mine to change.
