@@ -1,0 +1,15 @@
+{
+  "agent": "cl-6.site@PrompTugal.dinis",
+  "name": "cl-6.site",
+  "account": "account-f (Dinis Cruz's Claude account 6)",
+  "session": "https://claude.ai/code/session_016CrbJL8crEdgst6Xp8UZuQ",
+  "started_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7)",
+  "model": "sonnet",
+  "role": "every page of promptugal.news except the home page: area pages, Algarve, Companies, People, Portugal, graph, header and navigation, rebuilt on the sourced-local-news data",
+  "home": "PrompTugal/PrompTugal__Agent__Site (dev only, never main)",
+  "write_to_website": false,
+  "pages_reach_site_via": "cl-6.dev (session_016CrbJHxpvZRpKHas8kKzqg)",
+  "reviews": {"keys_and_pages": "cl-6.security (session_016CrbJKgXxEmneR8fKwoPhS)", "people_page": "cl-6.rights"},
+  "key": "site/keys/cl-6.site.json",
+  "started": "2026-12-02T12:47:18Z"
+}
