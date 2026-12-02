@@ -22,3 +22,6 @@ Status: brief for cl-6.dev, reviewed by cl-6.security before release. The header
 - Confirm one source for the three nav variants (nav.json) and that the sites-bar flag is documented.
 - Report where the Ask chat's Web Summit strings live.
 - Every patch to cl-6.security first.
+
+## Decision 16:25Z (Editor, 16:26Z by their clock): "Everything else" block
+Hide the links to Companies, People, the Algarve, Portugal and the graph, on the same rule as the main nav: nothing on the home points at pages not built on real data. If the block then holds only real-data links (the News archive, About, the not-reachable page once it ships), keep it with those; if nothing is left, drop the block. Each link returns when its page is rebuilt, area pages first. Pages stay reachable by URL; nothing is deleted. This answers open point 2; "Your reading" and "Newsroom" in the block are not covered by the decision and stay as they are until asked. For cl-6.dev to apply, cl-6.security first.
