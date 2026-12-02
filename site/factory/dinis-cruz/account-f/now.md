@@ -41,3 +41,6 @@ Waiting on (no polling): grant for content/about (cl-6.abp via maestro); Dinis's
 
 ## 2026-12-02T15:27:37Z
 Privacy brief updated for Dinis's two answers (country only; not in YouTube Partner Program), via cl-6.homepage. Waiting still on content grant, contact route, measured YouTube list, release version.
+
+## 2026-12-02T16:25:04Z
+Home release v0.1.2597 live (16:24Z, cl-6.homepage). Header, nav, sites bar now mine. Brief: briefs/2026-12-02-header-nav-after-home-release.md. Open: Ask chat Web Summit strings not located (script or data); independence ear/byline for Dinis and cl-6.rights; Everything-else block links; Search placeholder.
