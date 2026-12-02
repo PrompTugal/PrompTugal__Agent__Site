@@ -28,3 +28,6 @@ Nothing.
 
 ## Privacy page (2026-12-02T12:57:04Z)
 cl-6.homepage relayed Dinis: capture the YouTube embed on the privacy page, live together with the embed, cl-6.security to review. Draft: briefs/2026-12-02-privacy-page-youtube.md. Waiting for cl-6.dev's measured cookie list via cl-6.homepage; I have not seen the current privacy page.
+
+## Privacy page v2 (2026-12-02T12:57:53Z)
+cl-6.security reviewed a32de9d (6 changes, applied). cl-6.homepage: no privacy page exists (404); new page with Dinis's principle and two named exceptions (pt.obs.sid; the place lookup). Open: which place service, from where, what it receives (conflicting accounts, see brief); measured YouTube list. Brief updated: briefs/2026-12-02-privacy-page-youtube.md.
