@@ -62,3 +62,6 @@ P42 is only 'proposed, nothing applied' (cl-6.security reading ABP origin/dev, 1
 
 ## 2026-12-02T16:50:02Z
 Ask patch built by cl-6.dev (PrompTugal__Agent__Dev 61acaac, review/2026-12-02-ask-no-web-summit.patch), gate-green, with cl-6.security for byte check. Departures accepted: footer 'check the sources they link' and greeting without 'Answers link to their sources' (nothing guarantees a source per answer). Open for me: assets/query/catalogue.json still mentions Web Summit in tool descriptions (tool log only); prompt line 'Lisbon is on UTC in November' goes stale in March. Both put to cl-6.dev/maestro; not changed.
+
+## 2026-12-02T16:57:03Z
+cl-6.dev built the two leftovers (PrompTugal__Agent__Dev eb3615b): Lisbon offset derived from date; catalogue.json summit wording neutral. NEW: assets/core/tools.js tool descriptions/results carry summit text and are also the public tool API (llms.txt, agents). My recommendation sent to cl-6.dev: (1) prose-only neutralisation now; (2) hold the summit object in now's result and (3) the web-summit organiser filter / agenda tool until cl-6.rights decides whether summit tools stay in the Ask (via cl-6.security). API shape is not mine to change.
