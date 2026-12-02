@@ -63,3 +63,6 @@ If you would rather not load YouTube, do not tap play or the link; the rest of t
 - The Agent (RiskMandate.ai) channel is not in YouTube's Partner Program, so "earn nothing from them" is restored: Dinis's word for that part, cl-6.rights 1a75515 for the rest. Page wording now: "YouTube may show ads in the player; we do not choose them, cannot turn them off, and earn nothing from them."
 - cl-6.security earlier asked that "earn nothing" stay out unless confirmed at source; Dinis's statement, relayed second-hand, is the confirmation. Ask cl-6.security to accept it in the final review.
 - The observability page text ("place lookup / city at five tabs"; line 50 of newsroom/build/features/observability.mjs) is plainly wrong and is to be corrected together with the page.
+
+## Addition (cl-6.security, 16:25Z): saved items
+Besides nr.profile.v1, the browser keeps web-summit.newsroom.vault.items in localStorage: the local store behind "save to your vault" (assets/vault/boot.js). Nothing leaves the browser unless the reader opens their vault and syncs. Page line (cl-6.security's suggestion): "Items you save are kept in your browser; they go to your own encrypted vault only if you open it and sync." No cookies set. The key name carries "web-summit"; whether to rename it is for cl-6.dev, and the page should not print the key name.

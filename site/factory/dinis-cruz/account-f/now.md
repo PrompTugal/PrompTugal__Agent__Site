@@ -44,3 +44,6 @@ Privacy brief updated for Dinis's two answers (country only; not in YouTube Part
 
 ## 2026-12-02T16:25:04Z
 Home release v0.1.2597 live (16:24Z, cl-6.homepage). Header, nav, sites bar now mine. Brief: briefs/2026-12-02-header-nav-after-home-release.md. Open: Ask chat Web Summit strings not located (script or data); independence ear/byline for Dinis and cl-6.rights; Everything-else block links; Search placeholder.
+
+## 2026-12-02T16:26:19Z
+Ask chat strings received from cl-6.dev; replacement wording in briefs/2026-12-02-ask-chat-wording.md. Disclosure line decision needed (Dinis/cl-6.rights). Privacy brief gained the saved-items line (cl-6.security).
