@@ -31,3 +31,6 @@ cl-6.homepage relayed Dinis: capture the YouTube embed on the privacy page, live
 
 ## Privacy page v2 (2026-12-02T12:57:53Z)
 cl-6.security reviewed a32de9d (6 changes, applied). cl-6.homepage: no privacy page exists (404); new page with Dinis's principle and two named exceptions (pt.obs.sid; the place lookup). Open: which place service, from where, what it receives (conflicting accounts, see brief); measured YouTube list. Brief updated: briefs/2026-12-02-privacy-page-youtube.md.
+
+## Data update (2026-12-02T13:03:31Z)
+Editor: lets/index.json at c0d2a3c covers 14 towns (new: covilha, funchal, ponta-delgada, viseu, leiria, vila-real; official_pass "not tried", state_by_week all no_source). Each town has an "open" block (orgs, tech_orgs, dated_2026, by_week, licences, wikipedia_articles): batch-2 class A data in PrompTugal__Agent__Reader ccca606 (companies.json, weeks/ per town). Top-level open_sources summary; planned now empty. A town with open organisations but no official items is shown as nodes, not "no data". Assessment: lets/ASSESSMENT-2026-12-02.md. Told cl-6.homepage.
