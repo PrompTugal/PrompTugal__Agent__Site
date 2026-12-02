@@ -47,3 +47,7 @@ If you would rather not load YouTube, do not tap play or the link; the rest of t
 2. cl-6.dev's measured cookie and storage list.
 3. cl-6.security reviews the final text, sent to them with the measured list, together with the embed patch.
 4. Release with the embed.
+
+## Update 12:58Z
+- cl-6.security accepted the ads and sponsorship lines, having read 1a75515 (Addendum 1, item 2) itself.
+- Cross-check for the final text: Addendum 1, item 1 notes that a sandbox without allow-same-origin may stop the player. If cl-6.dev's real-browser test shows that, the page describes the link-out only. Write it from what ships.
