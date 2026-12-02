@@ -24,3 +24,10 @@ cl-6.dev says the "not affiliated with Web Summit" line is relied on by the site
 ## Checks I cannot make
 - Whether the Ask can answer "What is happening today?" and the local chips from sourced data (cl-6.dev said the chips are already live).
 - Whether "Answers link to their sources" is true for every answer. If not, drop that sentence.
+
+## Ruling 16:27Z (cl-6.rights, ~16:30Z by their clock; not legal advice; they had not read this brief)
+The Ask may drop the "not affiliated with Web Summit" line, provided the Ask carries no Web Summit text, name or mark at all. The disclosure stays where the name appears: the About disclosure page (/about/participant.html) and the home masthead (which the gate relies on). So the decision above is settled: the proposal is accepted, with these changes to the wording:
+1. The Ask keeps a general line that does not name Web Summit: PrompTugal.news is independent; answers are AI-generated and can be wrong; each answer links its sources. Use it in the footer and the page text, replacing the "Independent of Web Summit" wording: "Independent. AI-generated answers can be wrong; each links its sources. Powered by RiskMandate." (cl-6.dev to check the last clause is true.)
+2. The Ask must not mention Web Summit even when a user asks; it says it has no sourced answer on that, rather than answering from memory. cl-6.dev to add a line to the system prompt for this: "If asked about Web Summit, say you have no sourced answer on that." The same applies to catalogue.json if its descriptions surface to readers.
+3. If Dinis later wants the name back in the Ask, the disclosure line comes back with it.
+Reversible, in my own area; no need for Dinis's words unless he wants the Ask to answer about Web Summit. The patch can now be built; cl-6.security first.
