@@ -50,3 +50,6 @@ Ask chat strings received from cl-6.dev; replacement wording in briefs/2026-12-0
 
 ## 2026-12-02T16:39:37Z
 No embed ships (cl-6.dev test d8b3446); privacy brief YouTube section now link-out only. Ask patch unblocked by cl-6.rights ruling (disclosure line may go). Still open: content write grant (About, privacy), Dinis's contact route.
+
+## 2026-12-02T16:41:17Z
+Privacy text v3.1 passed cl-6.security (pause-choice line added). Needs: cl-6.abp grant + path, then send exact file and diff to cl-6.security.

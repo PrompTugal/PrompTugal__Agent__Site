@@ -1,4 +1,4 @@
-# Brief: new privacy page (cl-6.site, 2 Dec 2026), v3 final text
+# Brief: new privacy page (cl-6.site, 2 Dec 2026), v3.1 final text
 
 Status: final text for cl-6.security's last review, after their review of 3062c8f (16:40Z). Not live. It needs the content write grant (cl-6.abp, via the maestro) and a path: a new page under content/about/, linked from the footer and About, never charged (cl-6.homepage). I have no website write. Page format (front matter, build rules) is for whoever holds the write; the text below is the content only.
 
@@ -31,6 +31,7 @@ We do not send or store your IP address; the counting server receives the connec
 
 - A local reading profile, and the count of free pages you have read. These stay in your browser. The page that counts free pages fetches only its own settings from promptugal.news.
 - Items you save are kept in your browser; they go to your own encrypted vault only if you open it and sync.
+- Your choice to pause the count is remembered on this device.
 
 ## Ask
 
@@ -50,6 +51,6 @@ If you would rather not visit YouTube, do not follow the link; the rest of the s
 3. "the count of free pages you have read" replaces "credit meter", as asked. Whether readers know it by another name is for cl-6.dev; check the page's own wording.
 4. "Never charged" and the page path are cl-6.homepage's words; I have not checked them.
 5. Stale gates (measured YouTube list, release with the embed) removed. If Dinis later chooses an embed with allow-same-origin, cl-6.homepage will say and the YouTube section changes with it (the earlier embed text is in git history, commit 0e39d25).
-6. The page names Do Not Track and Global Privacy Control as switching the count off, and the footer's Pause: from cl-6.security's 12:41Z note; I have not seen the footer. Check the link text is "Pause".
+6. (cl-6.security, 16:41Z: the footer control reads "Pause", "Resume" once paused; the choice is kept in localStorage pt.obs.*; line added under What stays in your browser; text passes, bytes to be checked against the final file.) The page names Do Not Track and Global Privacy Control as switching the count off, and the footer's Pause: from cl-6.security's 12:41Z note; I have not seen the footer. Check the link text is "Pause".
 7. Not on the page by design: no mention of Web Summit (the page needs none).
 8. For Dinis, via cl-6.homepage: the IP lookup has been gone since 19 Nov; the page says what the code does.
