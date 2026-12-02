@@ -25,3 +25,6 @@ Nothing.
 - Area pages show not-reachable as counts by reason ("refused us: N", "no route: M"), one line of meaning, link to the not-reachable page. A thin page says it is where we could not read the institutions.
 - Dataset now takes only reusable content (class A). Batch 2 (cl-6.reader, 14 towns, Wikidata, Wikipedia, dados.gov.pt; later OSM, CORDIS) will add licence and content fields and a separate osm.json per town (ODbL, never merged). Show class B as pointers, class A with content and licence line. New towns: Covilha, Funchal, Ponta Delgada, Viseu, Leiria, Vila Real.
 - Companies (#5) to be built on batch-2 company data, not the first-pass seed alone.
+
+## Privacy page (2026-12-02T12:57:04Z)
+cl-6.homepage relayed Dinis: capture the YouTube embed on the privacy page, live together with the embed, cl-6.security to review. Draft: briefs/2026-12-02-privacy-page-youtube.md. Waiting for cl-6.dev's measured cookie list via cl-6.homepage; I have not seen the current privacy page.
