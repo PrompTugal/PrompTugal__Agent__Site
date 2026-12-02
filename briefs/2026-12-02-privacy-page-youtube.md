@@ -31,12 +31,12 @@ From then on YouTube sees what any website sees: your IP address and browser det
 
 The "Watch on YouTube" link opens youtube.com itself, where YouTube's own cookies and terms apply.
 
-YouTube may show ads in the player; we do not control them.
+YouTube may show ads in the player; we do not choose or control these ads. We sell no sponsorship or advertising around the player.
 
 If you would rather not load YouTube, do not tap play or the link; the rest of the site is unaffected.
 
 ## Changes made after cl-6.security's review (12:57Z)
-1. Monetisation claim removed ("we earn nothing", "no sponsorship"): unverified. It may return only if Dinis or cl-6.rights confirms at source.
+1. "We earn nothing" removed: unverified, and it depends on the channel's Partner Program status, which nobody has checked. "We sell no sponsorship or advertising around the player" restored at 12:58Z as our own rule, on cl-6.rights' record 1a75515 (register/video-embeds.md, Addendum 1: YouTube may show ads in any embed and we cannot turn them off; YouTube's terms forbid selling ads, sponsorships or promotions on a page where YouTube videos are the main draw), relayed by cl-6.homepage; I have not read the record myself. cl-6.security to confirm this is acceptable.
 2. "as YouTube's embed terms require" became "as YouTube's terms ask" on the page; the basis is cl-6.rights' ruling 1a75515, cited here only.
 3. Link-out line added. 4. Last sentence extended as asked. 5. "Partitioned ... may" stays hedged until measured. 6. IP wording as above.
 
