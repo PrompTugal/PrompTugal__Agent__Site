@@ -47,3 +47,6 @@ Home release v0.1.2597 live (16:24Z, cl-6.homepage). Header, nav, sites bar now 
 
 ## 2026-12-02T16:26:19Z
 Ask chat strings received from cl-6.dev; replacement wording in briefs/2026-12-02-ask-chat-wording.md. Disclosure line decision needed (Dinis/cl-6.rights). Privacy brief gained the saved-items line (cl-6.security).
+
+## 2026-12-02T16:39:37Z
+No embed ships (cl-6.dev test d8b3446); privacy brief YouTube section now link-out only. Ask patch unblocked by cl-6.rights ruling (disclosure line may go). Still open: content write grant (About, privacy), Dinis's contact route.

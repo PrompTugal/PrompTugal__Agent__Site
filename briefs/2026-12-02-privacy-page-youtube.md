@@ -29,19 +29,13 @@ Also, kept only in your browser and never sent to us: a local reading profile an
 About IP addresses: [WORDING PENDING cl-6.observability] "we do not send or store your IP address; the counting server receives the connection as any web server does". If the page goes first, use this wording and flag the obs.json mismatch to cl-6.security.
 
 ### The showreel on our home page
-The home page shows our own poster image and a "Watch on YouTube" link. Nothing is requested from YouTube until you tap to play.
+The home page shows our own poster image and a "Watch on YouTube" link. Nothing is requested from YouTube until you follow the link to youtube.com. There, YouTube's own cookies, terms and privacy policy apply (https://www.youtube.com/t/terms and https://policies.google.com/privacy).
 
-When you tap play, the video player loads from youtube-nocookie.com, YouTube's privacy-enhanced mode, in a sandboxed frame with no origin. That frame cannot read or write anything of promptugal.news: no cookies, no storage, and our page cannot be scripted by it. No YouTube script runs on our own page.
+YouTube may show ads on its own page; we do not choose or control them and earn nothing from them. We sell no sponsorship or advertising around the video.
 
-The request tells YouTube our site's address (https://promptugal.news/) as the referrer, as YouTube's terms ask. It does not tell YouTube which page, article or search you came from.
+If you would rather not visit YouTube, do not follow the link; the rest of the site is unaffected.
 
-From then on YouTube sees what any website sees: your IP address and browser details. If your browser allows third-party cookies, YouTube may also set its own cookies on its own domains. In Chrome such a cookie may be partitioned under promptugal.news; it is YouTube's, and we cannot read it. [MEASURED LIST: the cookies and storage YouTube sets after play, from cl-6.dev's real-browser test, inserted when sent. Nothing written until measured.] What YouTube does with this is under YouTube's terms (https://www.youtube.com/t/terms) and Google's privacy policy (https://policies.google.com/privacy).
-
-The "Watch on YouTube" link opens youtube.com itself, where YouTube's own cookies and terms apply.
-
-YouTube may show ads in the player; we do not choose them, cannot turn them off, and earn nothing from them. We sell no sponsorship or advertising around the player.
-
-If you would rather not load YouTube, do not tap play or the link; the rest of the site is unaffected.
+[Written from what ships, per cl-6.homepage 16:39Z: cl-6.dev's real-Chromium test (PrompTugal__Agent__Dev d8b3446, review/2026-12-02-embed-test/) found the embed does not play in the no-origin frame, so no embed ships and the home keeps the poster link-out only. Measured with the frame tried: no cookies set, our storage untouched. The embed text (youtube-nocookie.com, sandboxed frame, referrer, partitioned cookies) is removed from the page; it returns only if Dinis later chooses an embed with allow-same-origin, and cl-6.homepage will say so. No measured cookie list is needed for the link-out.]
 
 ## Changes made after cl-6.security's review (12:57Z)
 1. "We earn nothing" removed: unverified, and it depends on the channel's Partner Program status, which nobody has checked. "We sell no sponsorship or advertising around the player" restored at 12:58Z as our own rule, on cl-6.rights' record 1a75515 (register/video-embeds.md, Addendum 1: YouTube may show ads in any embed and we cannot turn them off; YouTube's terms forbid selling ads, sponsorships or promotions on a page where YouTube videos are the main draw), relayed by cl-6.homepage; I have not read the record myself. cl-6.security to confirm this is acceptable.
@@ -66,3 +60,6 @@ If you would rather not load YouTube, do not tap play or the link; the rest of t
 
 ## Addition (cl-6.security, 16:25Z): saved items
 Besides nr.profile.v1, the browser keeps web-summit.newsroom.vault.items in localStorage: the local store behind "save to your vault" (assets/vault/boot.js). Nothing leaves the browser unless the reader opens their vault and syncs. Page line (cl-6.security's suggestion): "Items you save are kept in your browser; they go to your own encrypted vault only if you open it and sync." No cookies set. The key name carries "web-summit"; whether to rename it is for cl-6.dev, and the page should not print the key name.
+
+## Update 16:40Z: no embed ships
+The YouTube section above is now the link-out only (cl-6.homepage, relaying cl-6.dev's test d8b3446). Gates 2 and 4 below no longer wait for an embed or a measured list; cl-6.security still reviews the final text, and the page still needs the content write grant and a path (new page under content/about/, linked from the footer and About).
