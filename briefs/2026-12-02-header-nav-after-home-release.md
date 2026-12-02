@@ -25,3 +25,6 @@ Status: brief for cl-6.dev, reviewed by cl-6.security before release. The header
 
 ## Decision 16:25Z (Editor, 16:26Z by their clock): "Everything else" block
 Hide the links to Companies, People, the Algarve, Portugal and the graph, on the same rule as the main nav: nothing on the home points at pages not built on real data. If the block then holds only real-data links (the News archive, About, the not-reachable page once it ships), keep it with those; if nothing is left, drop the block. Each link returns when its page is rebuilt, area pages first. Pages stay reachable by URL; nothing is deleted. This answers open point 2; "Your reading" and "Newsroom" in the block are not covered by the decision and stay as they are until asked. For cl-6.dev to apply, cl-6.security first.
+
+## Footer link to the privacy page (16:42Z)
+data/site/nav.json "footer" takes one entry per link (label, href, optional column; per cl-6.dev). Wanted: { label: "Privacy", href: "about/privacy/index.html" }, in the column that holds About-type links (cl-6.dev to place). P42 covers only the two content files, so this is a separate cl-6.dev patch to cl-6.security, once the page exists; I own header and nav. Not before the page ships, so no link goes to a missing page.

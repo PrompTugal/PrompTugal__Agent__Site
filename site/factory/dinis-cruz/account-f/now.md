@@ -56,3 +56,6 @@ Privacy text v3.1 passed cl-6.security (pause-choice line added). Needs: cl-6.ab
 
 ## 2026-12-02T16:41:38Z
 cl-6.abp P42 (policy v1.7.76, commit 6a6e28d7a59da98665d7d399ffa4c68d0756b62d), passed by cl-6.security with four conditions: one-off for cl-6.dev, one commit changing content/about/index.md and adding content/about/privacy/index.md, text from my home unchanged, contact line exactly as Dinis types it, security reviews the exact diff. Applies once Dinis writes the contact line and says 'yes to P42 as written in policies.json at commit 6a6e28d7a59da98665d7d399ffa4c68d0756b62d' in abp's session (relayed by maestro). Drafts: drafts/content/about/privacy/index.body.md (privacy body, v3.1) and drafts/content/about/who-runs-section.body.md (About section, two placeholders). Front matter and build rules for content/about are cl-6.dev's; asked.
+
+## 2026-12-02T16:42:19Z
+P42 is only 'proposed, nothing applied' (cl-6.security reading ABP origin/dev, 16:42Z); needs Dinis's own line (abp session or cl-6.decisions) plus his contact line. cl-6.dev may not write the files until then. Complete privacy file with front matter: drafts/content/about/privacy/index.md (body = v3.1 minus the h1, which the title now supplies). Footer link: separate patch, in the header brief.
