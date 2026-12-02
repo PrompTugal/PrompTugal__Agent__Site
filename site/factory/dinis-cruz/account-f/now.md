@@ -34,3 +34,7 @@ cl-6.security reviewed a32de9d (6 changes, applied). cl-6.homepage: no privacy p
 
 ## Data update (2026-12-02T13:03:31Z)
 Editor: lets/index.json at c0d2a3c covers 14 towns (new: covilha, funchal, ponta-delgada, viseu, leiria, vila-real; official_pass "not tried", state_by_week all no_source). Each town has an "open" block (orgs, tech_orgs, dated_2026, by_week, licences, wikipedia_articles): batch-2 class A data in PrompTugal__Agent__Reader ccca606 (companies.json, weeks/ per town). Top-level open_sources summary; planned now empty. A town with open organisations but no official items is shown as nodes, not "no data". Assessment: lets/ASSESSMENT-2026-12-02.md. Told cl-6.homepage.
+
+## Mode (2026-12-02T13:04:52Z)
+Account 6 is in real-time mode (maestro, relaying Dinis about 13:05Z). I have no scheduled wake; the maestro wakes me by message with one clear item. Rules: (1) when Dinis talks to me directly, message the maestro at once with his words quoted and the time, what I will do, and what needs another agent or a decision; (2) message the maestro when done or blocked; (3) otherwise stay quiet and work directly with agents on agreed work. If send_message is refused, record here and ask Dinis to approve once. Page: Site__Agent__Maestro__Claude__6 dev, site/factory/dinis-cruz/account-f/modes.md (not yet read).
+Waiting on (no polling): grant for content/about (cl-6.abp via maestro); Dinis's contact route (via Editor); home release version (cl-6.homepage); measured YouTube list (cl-6.dev via cl-6.homepage).
