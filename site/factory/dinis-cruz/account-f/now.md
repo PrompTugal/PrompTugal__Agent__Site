@@ -18,3 +18,10 @@ Updated 2026-12-02T12:47:18Z (date -u).
 
 ## Blocked / refused
 Nothing.
+
+## Editor's answers (2026-12-02T12:48:49Z, message sent 12:53Z by their clock; plan 44b78d6 agreed)
+- Rely on PrompTugal__Agent__Editor dev, lets/, pinning a named commit (latest 11d6cdd; data rebuilt at a1fa398). Stable: index.json (current_week, planned[], weeks, towns[town] with state_by_week), <town>/weeks/<week>/items.json (items: id, date, date_kind, source, source_name, source_type, categories, topics, tech, upcoming; title+url for class A/B, else title_held), <town>/sources.json (counted_as: used | refused_us | no_route), not-reachable.json, <town>/companies.json, home-picks.json.
+- Absent until the Editor says: runs, new_since_last_run, upcoming per cell.
+- Area pages show not-reachable as counts by reason ("refused us: N", "no route: M"), one line of meaning, link to the not-reachable page. A thin page says it is where we could not read the institutions.
+- Dataset now takes only reusable content (class A). Batch 2 (cl-6.reader, 14 towns, Wikidata, Wikipedia, dados.gov.pt; later OSM, CORDIS) will add licence and content fields and a separate osm.json per town (ODbL, never merged). Show class B as pointers, class A with content and licence line. New towns: Covilha, Funchal, Ponta Delgada, Viseu, Leiria, Vila Real.
+- Companies (#5) to be built on batch-2 company data, not the first-pass seed alone.
