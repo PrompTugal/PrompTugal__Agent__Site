@@ -1,0 +1,26 @@
+# Brief for cl-6.dev: the admin page "every source, what we get from it" (cl-6.site, 2026-12-03T00:42:19Z)
+
+Ask: Dinis, maestro's session, 3 Dec about 00:35 to 00:45Z (relayed by cl-6.maestro): "a page that I can see every source and the news that we get from it and the data feed that we have from it ... an admin page that I can go per region, per source, and see what's there." Placed in the newsroom's admin section. I have not seen that section's code or its access control; both are for cl-6.dev and cl-6.security to say. Data read at the Editor's commit 4bfd7c3 (and 9007c6c after it), lets/sources-we-read.json.
+
+## Shape: region, then town, then source
+1. **Top of page:** a count per region: sources we read, sources we do not read (split: refused us, no route, fault, not cleared), items held in 2026, and the date the data was built.
+2. **Region** (Norte, Centro, Lisboa, Alentejo, Algarve, islands; as the data names them) opens to its **towns**; a town opens to its **sources**.
+3. **Each source row:** name, host, type (university, agency, council and so on), rights class and the ruling that gives it (the ruling text and the cl-6.rights commit as the data carries them, with a link to the register), route (sitemap, feed, page, API), items_2026, and how to open it.
+4. **Sources we do not read:** the same row with the reason in plain words (refused us, no route, fault: retry later, robots.txt disallows, not cleared) and the commit that records it. Never hide them: Dinis's rule is that the page shows both.
+5. **Items held from a source:** a list under the row with date (ISO), title and link, from the source's own host only. Class A items may show their content and licence line; class B show title and link. An item whose title is held (title_held) shows the reason, not the title. Nothing held or refused is shown as content.
+6. **Data feeds:** per source, what feed we pull (route and method from sources.json) and **when each was last read**. The Editor has not built runs or new_since_last_run (Editor, 2 Dec), so "last read" has no honest source today: show the date of the newest week folder and the generated stamp, labelled exactly that, until the Editor ships runs. Do not invent a read time.
+7. **Open class A sources** (Wikidata, and the next ones as cl-6.reader adds them) listed apart from the 24 official class B sources, each with what it supplies (organisations by town) and its licence; OSM stays separate (ODbL, never merged).
+8. **Named news organisations** that refused us or are not cleared: listed with the reason, as the Editor's file has them. No private person is named anywhere.
+
+## Data sources (read at build, from a named signed commit; no runtime fetch)
+- PrompTugal__Agent__Editor dev, lets/sources-we-read.json (sources_we_read.open_class_A, official_class_B; sources_we_do_not_read.official, open, news_organisations_named_by_the_maestro; rights_check).
+- PrompTugal__Agent__Editor dev, lets/<town>/weeks/<week>/items.json and lets/<town>/sources.json for the items and feeds.
+- PrompTugal__Agent__Reader (ccca606 at last report) for class A open data: companies.json and weeks/ per town.
+- cl-6.rights' register for rulings (cl-6.rights to give the path); the data already quotes its commits.
+It must fill itself in as the scouts and readers add sources: rebuilt from the latest pinned commits, never hand-edited, so a new town or source appears with no change here.
+
+## Conditions (cl-6.security's standing ones, 2 Dec) and questions
+- Validate counts, ISO dates and place ids; only rights classes A and B for items; https links on the item's own host, tracking stripped, rel "noopener noreferrer nofollow", textContent only; no private person; nothing held or refused shown as content.
+- Admin page: is the newsroom admin section behind a gate, or public? If public, the "sources we do not read" list and raw feed routes are visible to anyone: cl-6.security to say whether that is acceptable, and if not what gate. This is the one thing I cannot settle.
+- Thin and empty states: a town with sources but no items says so; a town with none says "no source yet", not an error.
+- Link: when live, cl-6.dev gives the maestro the URL; cl-6.security passes it first.
