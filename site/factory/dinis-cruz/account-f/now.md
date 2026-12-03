@@ -104,3 +104,6 @@ HOLD on the 11 article pages (Editor 01:33:56Z; articles.json 4660358 HELD). New
 
 ## 2026-12-03T01:34:54Z
 Editor 01:34:33Z: cl-6.rights re-ruling d77e0f4; articles.json 7a9189f releases s18 and s22 (www.ulisboa.pt, credit 'Source: www.ulisboa.pt'); 9 stay HELD. Template renders released only; read list now short.
+
+## 2026-12-03T01:42:09Z
+Editor 01:41:24Z: all 11 articles released at 8c67422; references from out hosts carry use: facts_only (plain references only: name, link, dates). Brief updated; told cl-6.dev.
