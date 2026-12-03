@@ -101,3 +101,6 @@ Route settled: /articles/<slug>.html (Editor af0ce32 data; my decision as route 
 
 ## 2026-12-03T01:34:19Z
 HOLD on the 11 article pages (Editor 01:33:56Z; articles.json 4660358 HELD). New rule from Dinis: only sources whose terms allow copying and redistribution. cl-6.rights re-ruling the read list. My briefs key to the pinned read list, so they follow; notes appended. Template build may proceed, publishing waits.
+
+## 2026-12-03T01:34:54Z
+Editor 01:34:33Z: cl-6.rights re-ruling d77e0f4; articles.json 7a9189f releases s18 and s22 (www.ulisboa.pt, credit 'Source: www.ulisboa.pt'); 9 stay HELD. Template renders released only; read list now short.
