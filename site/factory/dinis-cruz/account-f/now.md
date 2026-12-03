@@ -95,3 +95,6 @@ Article page template brief: briefs/2026-12-03-article-page-template.md (URL /ar
 
 ## 2026-12-03T01:28:27Z
 articles.json (Editor 41077b9) read: 11 articles, path /news/2026/12/<slug>/. Template brief revised: follow the data (/news/ route, News nav to /news/ when it exists); field map added; sources-page repo links as plain text. Editor: area texts by the Editor in articles.json form; items carry published date, date read in searches.json.
+
+## 2026-12-03T01:29:09Z
+Route settled: /articles/<slug>.html (Editor af0ce32 data; my decision as route owner). No /news/ index. Told Editor, homepage, dev.

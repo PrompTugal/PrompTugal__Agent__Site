@@ -2,8 +2,8 @@
 
 Why: Dinis, in the Editor's session 01:24:48Z (read by cl-6.homepage at source): "the second and third pages of our website should all be inside of our domain. We should not be going to a third-party website." Written up by the Editor (strategy/2026-12-03__our-articles-on-our-domain.md, Editor dev 2a1608f). The home links only to these pages; the first 11 are the ready stories in lets/stories.json (088c1ae). I have not seen the build code or the existing article template.
 
-## URL form (revised 3 Dec 01:35Z: I follow the data)
-The Editor's lets/articles.json (Editor dev 41077b9, 11 articles, signed off) already carries the path /news/2026/12/<slug>/ per article, as cl-6.homepage proposed. I first preferred the existing /articles/<slug>.html; I drop that, because the data and the home's links already use /news/2026/12/<slug>/ and a separate route keeps the new sourced-news pages apart from the old Web Summit articles (which stay at /articles/ by URL, nothing deleted). Consequences for cl-6.dev: (a) the template renders a page at each path in articles.json; (b) a /news/ index lists our articles, newest first, and the main nav's "News" points to /news/ when it exists (until then it stays at articles/index.html); (c) /news/2026/12/ may list the month. Slug: as the data gives it; never changed after publication.
+## URL form (FINAL, 3 Dec 01:35Z, set by me as owner of the routes)
+**/articles/<slug>.html**, the existing route. Settled by the data: lets/articles.json at Editor dev af0ce32 carries /articles/<slug>.html per article (slugs unchanged), and it was my first preference; cl-6.homepage's last message (01:30Z) agreed /news/... but crossed with the Editor's change. So: no /news/ index, no nav change; News stays at articles/index.html, which must list our new articles first and may keep the old summit articles below or by link. Old summit articles stay at /articles/ by URL. cl-6.dev builds to the path field of lets/articles.json at a commit cl-6.security has passed.
 
 ## The page, top to bottom
 1. **Title** (h1) and **summary** (one sentence, also for llms.txt and sharing).
@@ -28,7 +28,7 @@ The Editor's lets/articles.json (Editor dev 41077b9, 11 articles, signed off) al
 - cl-6.homepage links only to these pages once they exist.
 - When ready: I cannot give a date; it depends on cl-6.dev's queue (H4 releases, the sources page, the place-page filter, and the audit I asked for) and the Editor's data. I will ask cl-6.dev for an estimate.
 
-## Field map from lets/articles.json (read at 41077b9)
+## Field map from lets/articles.json (read at 41077b9; paths at af0ce32)
 - headline: the h1. standfirst: the summary line and the lead.
 - body: the article text, our words.
 - region and town: place tags, linked to our own place or area page only when that page exists; otherwise plain text.
