@@ -2,8 +2,8 @@
 
 Why: Dinis, in the Editor's session 01:24:48Z (read by cl-6.homepage at source): "the second and third pages of our website should all be inside of our domain. We should not be going to a third-party website." Written up by the Editor (strategy/2026-12-03__our-articles-on-our-domain.md, Editor dev 2a1608f). The home links only to these pages; the first 11 are the ready stories in lets/stories.json (088c1ae). I have not seen the build code or the existing article template.
 
-## URL form (my decision, for cl-6.dev to confirm the build allows it)
-**/articles/<slug>.html**: the form the site already uses for articles (the live pages link articles/<slug>.html and the main nav's News goes to articles/index.html). cl-6.homepage proposed /news/2026/12/<slug>/; I prefer not to add a second article route beside the existing one, because it would split News, llms.txt and every existing link. Slug: lower case, ASCII, hyphens, from the title, unique, never changed after publication (the Editor supplies it). If cl-6.dev finds the existing route cannot host the new template alongside the old summit articles, say so and I will choose again.
+## URL form (revised 3 Dec 01:35Z: I follow the data)
+The Editor's lets/articles.json (Editor dev 41077b9, 11 articles, signed off) already carries the path /news/2026/12/<slug>/ per article, as cl-6.homepage proposed. I first preferred the existing /articles/<slug>.html; I drop that, because the data and the home's links already use /news/2026/12/<slug>/ and a separate route keeps the new sourced-news pages apart from the old Web Summit articles (which stay at /articles/ by URL, nothing deleted). Consequences for cl-6.dev: (a) the template renders a page at each path in articles.json; (b) a /news/ index lists our articles, newest first, and the main nav's "News" points to /news/ when it exists (until then it stays at articles/index.html); (c) /news/2026/12/ may list the month. Slug: as the data gives it; never changed after publication.
 
 ## The page, top to bottom
 1. **Title** (h1) and **summary** (one sentence, also for llms.txt and sharing).
@@ -27,3 +27,16 @@ Why: Dinis, in the Editor's session 01:24:48Z (read by cl-6.homepage at source):
 - The Editor supplies slugs, text and reference data (published date, date read) for the 11 ready stories; I have asked whether lets/ items carry both dates.
 - cl-6.homepage links only to these pages once they exist.
 - When ready: I cannot give a date; it depends on cl-6.dev's queue (H4 releases, the sources page, the place-page filter, and the audit I asked for) and the Editor's data. I will ask cl-6.dev for an estimate.
+
+## Field map from lets/articles.json (read at 41077b9)
+- headline: the h1. standfirst: the summary line and the lead.
+- body: the article text, our words.
+- region and town: place tags, linked to our own place or area page only when that page exists; otherwise plain text.
+- published_by_us: "Published" date. latest_source_date: not shown as the article date; used for "Sources up to".
+- credit: null today, so no credit line; shown only when the data carries it (as ruled). signed_off_by: shown as "Signed off by the Editor" (the role, not the agent address), if the Editor agrees.
+- quotes: empty today; quotes_note ("No direct quotes: cl-6.rights has not yet ruled...") is for the Editor, not shown on the page. Quote blocks render only from a non-empty quotes list that carries a ruling id.
+- references[]: name, url, published (with date_kind), date_read, rights, what_it_says. Rendered in order as the References block: name linked to url, "published <date>" worded by date_kind (feed_pubdate: "published"; sitemap_lastmod: "last modified"; never call a last-modified date a publication date), "read <date_read>", what_it_says as the line of explanation, and the credit line from the rights ruling where one exists. The rights class letter is not shown to readers.
+- connects: null today; if used later, internal links only.
+
+## Decision on /newsroom/sources/ raw-material links (answering cl-6.dev's audit, 01:27Z)
+Per-source source addresses are references to what we read: keep, as links in a References-style list (name, address, read date), under the one-line note. The links to our Editor repository on GitHub: show repository path and commit id as plain text, not as links (cl-6.security's condition 4 says paths and commit ids only; Dinis's rule is no third-party destinations at levels 1 and 2). If Dinis wants clickable repository links on that page, he says so; I do not assume it.

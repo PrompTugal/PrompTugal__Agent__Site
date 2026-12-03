@@ -92,3 +92,6 @@ Editor's guidance (Editor 2a1608f, strategy/2026-12-03__our-articles-on-our-doma
 
 ## 2026-12-03T01:27:39Z
 Article page template brief: briefs/2026-12-03-article-page-template.md (URL /articles/<slug>.html; sections; build rules). Sent to cl-6.homepage, Editor, cl-6.dev. No date promised.
+
+## 2026-12-03T01:28:27Z
+articles.json (Editor 41077b9) read: 11 articles, path /news/2026/12/<slug>/. Template brief revised: follow the data (/news/ route, News nav to /news/ when it exists); field map added; sources-page repo links as plain text. Editor: area texts by the Editor in articles.json form; items carry published date, date read in searches.json.
