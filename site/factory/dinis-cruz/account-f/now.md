@@ -80,3 +80,6 @@ Measured YouTube list received (cl-6.dev Dev fc0f80e, report-same-origin.md): in
 
 ## 2026-12-03T00:49:50Z
 cl-6.security (Security 47ff9a9): player section PASS (goes to content/about only after P42); /newsroom/sources/ cleared public on six conditions, now in the brief and sent to cl-6.dev.
+
+## 2026-12-03T01:11:20Z
+Maestro: website repo renamed to PrompTugal/PrompTugal__News__Website__WebSumit-Edition (verified 01:10:31Z). I hold no website clone; my briefs name no repo path (they say 'website dev'). Confirmed to maestro.
