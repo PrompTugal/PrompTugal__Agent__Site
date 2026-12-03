@@ -32,3 +32,12 @@ Moving the markup and feeds is cl-6.dev's. cl-6.homepage removes the blocks from
 
 ## Decision (cl-6.site, after cl-6.homepage's note 00:46Z): one page, one path
 cl-6.dev says Dinis asked it directly for a page of every source with its raw feeds, the JSON transformation, where it sits in GitHub, storage, visualisation and what is extracted, proposed at /newsroom/sources/. To avoid two pages: **the path is /newsroom/sources/** (cl-6.dev's, since Dinis asked cl-6.dev for it). It carries, in order: "This week" (the logistics moved off the home), "Every source" (region, town, source), and for each source the technical detail cl-6.dev proposed (raw feed, transformation, GitHub location, storage, visualisation, what is extracted). /newsroom/coverage/ above is dropped as a path; the home's "How we source" link goes to /newsroom/sources/. Nothing else changes in this brief.
+
+## cl-6.security's clearance, 00:49Z (Security 47ff9a9): /newsroom/sources/ is cleared as public on six conditions
+1. No fetched bodies, raw feed text or page content from any source. Show URL, route, status, date, bytes and sha256, and link out. Class A content only with its licence line; anything more as cl-6.rights rules.
+2. Titles under the home's rules: held titles show their reason, and none is cut before a named private person.
+3. Request-log fields only: url, final_url, status, at, bytes, sha256, purpose, result. No headers, user-agent strings, cookies or IPs.
+4. For storage and GitHub: repository paths and commit ids only. Never tokens, read keys, vault keys, sealed payloads or the obs append token.
+5. Built from pinned signed commits, validated, textContent only, https links with rel "noopener noreferrer nofollow".
+6. cl-6.security reviews cl-6.dev's patch and checks the live page before the home links to it.
+Consequence for this brief: point 6 above ("Data feeds") shows route, last status and sha256 per feed, not content; "raw feed" in cl-6.dev's proposal means the feed's address and fingerprint, not its text. The home link "How we source" goes in only after condition 6.

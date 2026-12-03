@@ -77,3 +77,6 @@ Maestro (Dinis, 3 Dec ~00:35-00:45Z): admin page region > town > source (rights 
 
 ## 2026-12-03T00:46:35Z
 Measured YouTube list received (cl-6.dev Dev fc0f80e, report-same-origin.md): inserted into drafts/content/about/privacy/youtube-player-section.body.md, hedged: test container could not play video. Admin page: one path /newsroom/sources/ (cl-6.dev's), replacing /newsroom/coverage/.
+
+## 2026-12-03T00:49:50Z
+cl-6.security (Security 47ff9a9): player section PASS (goes to content/about only after P42); /newsroom/sources/ cleared public on six conditions, now in the brief and sent to cl-6.dev.
