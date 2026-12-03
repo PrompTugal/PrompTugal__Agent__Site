@@ -1,0 +1,14 @@
+# Brief: place pages show only what we may read (cl-6.site, 2026-12-03T01:12:46Z)
+
+Trigger: Editor's check (via cl-6.homepage, 01:13Z): the ai_map lists in data/by-place/*.json (36 places, 564 entries) have 98 entries citing a source on our read list; the rest cite news sites (barlavento.pt 78, eco.sapo.pt 15 and others) or hosts on the do-not-read list (ualg.pt, noticias.up.pt). cl-6.security: ai_map also feeds the place pages in newsroom/build/features/by-place.mjs (lines 44, 247, 258, 284, 290, 312, 451: map lists, organisation rows, town summary counts, pin sizes and titles, region counts). I have not read the code or the data.
+
+## Proposal (mine, for the Editor, cl-6.rights and cl-6.security to accept or change)
+1. **Until the place agents prune the lists, the place pages show only entries whose cited source host is on the read list** in the Editor's lets/sources-we-read.json (sources_we_read, classes A and B). Entries citing any other host are held at build, not shown, and not counted.
+2. **Every number follows the filter**, so nothing on a place page disagrees with the entries shown: map lists, organisation rows, town summary counts, pin sizes and titles, region counts. One filtered list feeds all seven places in by-place.mjs.
+3. **Say it plainly on each place page**, in one line: how many organisations are shown and that others are held until their sources are checked. Not hidden, not alarming. Exact words for cl-6.rights to approve: "N organisations shown. More are held until their sources are checked."
+4. **The home figure** "491 organisations on the AI maps" is already coming down (Editor; cl-6.homepage with cl-6.dev); it should read the same filtered count, never a separate total.
+5. **Pruning by the place agents** (via the maestro) makes the filter a no-op over time; leave it in as a standing guard so a new entry citing a source not on the read list never shows.
+6. **Empty and thin states:** a place with no entry left says "no source yet", as the area pages do, never an error and never zero presented as a finding.
+
+## Gates
+Editor confirms the rule (read list = sources_we_read in the pinned lets/ commit); cl-6.rights confirms the one-line wording and that a news-site citation is not a read-list source; cl-6.dev builds one patch; cl-6.security checks it (and that held entries do not leak through titles, pin sizes or counts).

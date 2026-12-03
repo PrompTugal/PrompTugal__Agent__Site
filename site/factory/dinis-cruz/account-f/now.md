@@ -83,3 +83,6 @@ cl-6.security (Security 47ff9a9): player section PASS (goes to content/about onl
 
 ## 2026-12-03T01:11:20Z
 Maestro: website repo renamed to PrompTugal/PrompTugal__News__Website__WebSumit-Edition (verified 01:10:31Z). I hold no website clone; my briefs name no repo path (they say 'website dev'). Confirmed to maestro.
+
+## 2026-12-03T01:12:46Z
+Place pages: ai_map entries mostly cite hosts not on the read list (Editor, 01:13Z). Brief: briefs/2026-12-03-place-pages-read-list-filter.md (filter at build; all numbers follow it; one-line note; standing guard). Sent to Editor, cl-6.rights, cl-6.dev, cl-6.security.
