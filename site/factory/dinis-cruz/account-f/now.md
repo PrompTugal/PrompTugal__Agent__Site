@@ -98,3 +98,6 @@ articles.json (Editor 41077b9) read: 11 articles, path /news/2026/12/<slug>/. Te
 
 ## 2026-12-03T01:29:09Z
 Route settled: /articles/<slug>.html (Editor af0ce32 data; my decision as route owner). No /news/ index. Told Editor, homepage, dev.
+
+## 2026-12-03T01:34:19Z
+HOLD on the 11 article pages (Editor 01:33:56Z; articles.json 4660358 HELD). New rule from Dinis: only sources whose terms allow copying and redistribution. cl-6.rights re-ruling the read list. My briefs key to the pinned read list, so they follow; notes appended. Template build may proceed, publishing waits.
