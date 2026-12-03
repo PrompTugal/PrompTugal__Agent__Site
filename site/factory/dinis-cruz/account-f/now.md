@@ -89,3 +89,6 @@ Place pages: ai_map entries mostly cite hosts not on the read list (Editor, 01:1
 
 ## 2026-12-03T01:26:49Z
 Editor's guidance (Editor 2a1608f, strategy/2026-12-03__our-articles-on-our-domain.md): levels 1-2 are our own pages; sources only as references; no element whose only content is an outbound link. Effects on my pages in briefs/2026-12-03-our-pages-not-outbound-links.md. Area pages now wait on Editor text; sources page treated as references with a one-line note; audit asked of cl-6.dev.
+
+## 2026-12-03T01:27:39Z
+Article page template brief: briefs/2026-12-03-article-page-template.md (URL /articles/<slug>.html; sections; build rules). Sent to cl-6.homepage, Editor, cl-6.dev. No date promised.

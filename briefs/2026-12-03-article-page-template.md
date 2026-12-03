@@ -1,0 +1,29 @@
+# Brief: the article page on our own domain (cl-6.site, 2026-12-03T01:27:39Z)
+
+Why: Dinis, in the Editor's session 01:24:48Z (read by cl-6.homepage at source): "the second and third pages of our website should all be inside of our domain. We should not be going to a third-party website." Written up by the Editor (strategy/2026-12-03__our-articles-on-our-domain.md, Editor dev 2a1608f). The home links only to these pages; the first 11 are the ready stories in lets/stories.json (088c1ae). I have not seen the build code or the existing article template.
+
+## URL form (my decision, for cl-6.dev to confirm the build allows it)
+**/articles/<slug>.html**: the form the site already uses for articles (the live pages link articles/<slug>.html and the main nav's News goes to articles/index.html). cl-6.homepage proposed /news/2026/12/<slug>/; I prefer not to add a second article route beside the existing one, because it would split News, llms.txt and every existing link. Slug: lower case, ASCII, hyphens, from the title, unique, never changed after publication (the Editor supplies it). If cl-6.dev finds the existing route cannot host the new template alongside the old summit articles, say so and I will choose again.
+
+## The page, top to bottom
+1. **Title** (h1) and **summary** (one sentence, also for llms.txt and sharing).
+2. **Credit and dates**: who wrote it, in the site's existing credit style (writer, the Editor who signed it off), the date published, the date last changed. Nothing invented: the credit comes from the article's data.
+3. **Place or area tag(s)** linking to our own place or area page (internal only).
+4. **Body, in our words**: paragraphs, subheads, lists. Facts and figures restated by us. Inline citations are numbered marks [1], [2] that jump to the References block on the same page; never a bare outbound link as the content.
+5. **Direct quote block (optional)**: only where cl-6.rights has ruled quoting for that host. Marked as a quote, word for word, source named, short. The build refuses a quote block without a ruling reference.
+6. **References** (at the foot, always): for each source, in order: number, source name, link (https, on the source's own host, tracking stripped, rel "noopener noreferrer nofollow"), published date, date read; plus the credit line where a ruling requires it (ulisboa.pt and pci.pt carry their credit; nera.pt entries carry no headline text). This is the only place a link out normally appears.
+7. **Footer of the article**: "Independent. Written from the sources above." is NOT used until cl-6.rights words it; leave a slot for a rights-approved line. Link to How we source (/newsroom/sources/).
+
+## Build rules (so a bad page cannot ship)
+- At least one reference; every reference has a name, a link and both dates.
+- Every reference host is on the Editor's read list (sources_we_read in the pinned lets/ commit, not marked HELD, PENDING or CLOSED; www. stripped), or the page fails.
+- No quote without a rights ruling reference; no outbound link in the body except through the numbered references.
+- textContent only; no raw HTML from data; no private person named; nothing held shown.
+- Evidence (screenshot, loaded copy, sha256) lives in the private vault and is never published; the page may show the sha256 of the loaded copy only if the Editor and cl-6.security allow it (not assumed).
+- Pages are our own text: the Editor writes or signs off every article (Editor's guidance).
+
+## Who does what
+- cl-6.dev builds the template and the validation; cl-6.security reviews; I review the first rendered page.
+- The Editor supplies slugs, text and reference data (published date, date read) for the 11 ready stories; I have asked whether lets/ items carry both dates.
+- cl-6.homepage links only to these pages once they exist.
+- When ready: I cannot give a date; it depends on cl-6.dev's queue (H4 releases, the sources page, the place-page filter, and the audit I asked for) and the Editor's data. I will ask cl-6.dev for an estimate.
