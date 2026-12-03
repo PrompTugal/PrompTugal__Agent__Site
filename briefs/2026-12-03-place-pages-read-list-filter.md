@@ -19,3 +19,11 @@ Editor confirms the rule (read list = sources_we_read in the pinned lets/ commit
 3. A news-site citation (barlavento.pt, eco.sapo.pt, rtp.pt and the rest) does not count as a read-list source; nor do do-not-read hosts (ualg.pt, noticias.up.pt and others).
 4. Keep source rules on what shows: nera.pt entries show no headline text; ulisboa.pt and pci.pt entries carry their credit.
 The line "N organisations shown. More are held until their sources are checked." is approved by the Editor; cl-6.rights' approval of the wording and of point 3 is still awaited. Standing guard after pruning: agreed.
+
+## cl-6.rights' ruling, 01:13Z (~01:30Z by their clock; not legal advice; brief not opened)
+- The line "N organisations shown. More are held until their sources are checked." is fine: true, neutral, names no host or reason.
+- Rule, stricter than my first draft: show an organisation only where at least one cited source is on the read list (classes A and B as sources_we_read records them) AND everything displayed about it comes from that source. Hold the rest, uncounted.
+- A news site (barlavento.pt, eco.sapo.pt and the like) does not count as a read-list source (class C or unclear; Barlavento reserves its content; no licence). An organisation cited only by a news piece is held.
+- If the same organisation also has an A or B source (Wikidata, its own site), it may show on that source alone, with no wording or fact that only the news piece gave.
+- Keep the source link and read date on each shown item.
+Consequence for the build (cl-6.dev): the filter is per field, not per entry: a shown entry must not carry text, figures or tags that came only from a non-read-list citation. If an entry mixes sources, show only the fields traceable to the read-list source; if the data cannot say which field came from which source, show name and place only plus the read-list source link, and hold the rest. Never show an entry without its source link and read date.
