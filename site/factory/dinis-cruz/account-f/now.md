@@ -68,3 +68,6 @@ cl-6.dev built the two leftovers (PrompTugal__Agent__Dev eb3615b): Lisbon offset
 
 ## 2026-12-02T17:13:24Z
 Ask is live without Web Summit text as v0.1.2598 (cl-6.dev; cl-6.security's post-review passed). tools.js step 1 built (PrompTugal__Agent__Dev e4490a2, prose only, with security for byte check). Held for cl-6.rights via cl-6.security: the 'summit' object in now's result; organiser value 'web-summit' and kind 'night-summit' in tool schemas. Real bug found by cl-6.dev: the tools compare UTC against the agenda's Lisbon wall-clock times (field lisbon_time), an hour out from late March to October; fixing it changes shared helpers of the public tool API; for cl-6.security to decide. Not mine to change.
+
+## 2026-12-03T00:35:25Z
+Dinis chose an in-page YouTube player keeping YouTube's origin (via cl-6.homepage 00:35Z). Privacy YouTube section variant drafted: drafts/content/about/privacy/youtube-player-section.body.md; measured cookie list still to come from cl-6.dev; link-out text stays the fallback. P42 and contact line still open.
