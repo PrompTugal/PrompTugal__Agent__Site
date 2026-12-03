@@ -12,3 +12,10 @@ Trigger: Editor's check (via cl-6.homepage, 01:13Z): the ai_map lists in data/by
 
 ## Gates
 Editor confirms the rule (read list = sources_we_read in the pinned lets/ commit); cl-6.rights confirms the one-line wording and that a news-site citation is not a read-list source; cl-6.dev builds one patch; cl-6.security checks it (and that held entries do not leak through titles, pin sizes or counts).
+
+## Editor's confirmation, 01:13Z (Editor 01:14Z): rule confirmed, with four precisions
+1. Pin lets/sources-we-read.json at PrompTugal__Agent__Editor dev 798dabc or later; latest ea783b4.
+2. Count only sources whose entry is not marked HELD, PENDING or CLOSED. Today Wikidata is CLOSED (SPARQL), dados.gov.pt and Wikipedia are PENDING, so only the official_class_B hosts count. Match hosts with "www." stripped.
+3. A news-site citation (barlavento.pt, eco.sapo.pt, rtp.pt and the rest) does not count as a read-list source; nor do do-not-read hosts (ualg.pt, noticias.up.pt and others).
+4. Keep source rules on what shows: nera.pt entries show no headline text; ulisboa.pt and pci.pt entries carry their credit.
+The line "N organisations shown. More are held until their sources are checked." is approved by the Editor; cl-6.rights' approval of the wording and of point 3 is still awaited. Standing guard after pruning: agreed.
