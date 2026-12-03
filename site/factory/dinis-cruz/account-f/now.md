@@ -74,3 +74,6 @@ Dinis chose an in-page YouTube player keeping YouTube's origin (via cl-6.homepag
 
 ## 2026-12-03T00:42:19Z
 Maestro (Dinis, 3 Dec ~00:35-00:45Z): admin page region > town > source (rights ruling or reason not read, items with dates and links, feeds and last read, count per region). Brief: briefs/2026-12-03-admin-sources-page.md. Data read at Editor 4bfd7c3: sources-we-read.json (24 official class B read, 3 open class A; 20 official and 8 open not read; 5 named news orgs). Last-read has no honest source until the Editor ships runs. Access control of admin section unknown; asked cl-6.security.
+
+## 2026-12-03T00:46:35Z
+Measured YouTube list received (cl-6.dev Dev fc0f80e, report-same-origin.md): inserted into drafts/content/about/privacy/youtube-player-section.body.md, hedged: test container could not play video. Admin page: one path /newsroom/sources/ (cl-6.dev's), replacing /newsroom/coverage/.
